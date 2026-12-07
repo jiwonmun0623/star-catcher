@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>별빛 수집가</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <div class="pill"><span class="label">SCORE</span><b id="score">0</b></div>
+      <div class="pill combo"><span class="label">COMBO</span><b id="combo">x1</b></div>
+      <div class="pill"><span class="label">BEST</span><b id="best">0</b></div>
+      <div class="pill"><span id="lives"></span></div>
+    </div>
+
+    <div id="dashBar"><div id="dashFill"></div><span>DASH</span></div>
+
+    <div id="overlay" class="show">
+      <div class="card">
+        <div class="logo">✦</div>
+        <h1>별빛 수집가</h1>
+        <p class="tagline">밤하늘의 별을 모으는 작은 여행</p>
+
+        <div class="legend">
+          <div class="item"><i class="ic star"></i><span>별 모으기</span></div>
+          <div class="item"><i class="ic rock"></i><span>운석 피하기</span></div>
+          <div class="item"><i class="ic shield"></i><span>보호막 1회</span></div>
+        </div>
+
+        <div class="controls">
+          <div><kbd>마우스</kbd><kbd>터치</kbd><kbd>WASD</kbd> 이동</div>
+          <div><kbd>Space</kbd><kbd>클릭</kbd> 대시 · 무적 + 운석 파괴</div>
+        </div>
+
+        <p id="result"></p>
+        <button id="startBtn">게임 시작</button>
+        <p class="hint">Enter 키로도 시작할 수 있어요</p>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
